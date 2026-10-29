@@ -1,6 +1,6 @@
 # Hi there, I'm Basem Sameh 👋
 
-### Frontend Developer | Angular Specialist | MIS Student @ Faculty of Commerce
+### Frontend Developer | Angular
 
 <div align="center">
 <!-- [![Repos Badge](https://badges.pufler.dev/repos/basemsameh)](https://badges.pufler.dev) -->
